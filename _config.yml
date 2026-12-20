@@ -4,5 +4,11 @@ google_analytics:
 show_downloads: true
 theme: jekyll-theme-slate
 
-gems:
+plugins:
   - jekyll-mentions
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+
+optional_front_matter:
+  remove_originals: true
