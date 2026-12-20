@@ -11,3 +11,9 @@
     mermaid.run({ querySelector: '.mermaid' });
   });
 </script>
+<style>
+  /* 放宽主题默认 640px 的内容列，桌面端使用更宽的阅读宽度 */
+  @media (min-width: 993px) {
+    .inner { max-width: 1000px; }
+  }
+</style>
